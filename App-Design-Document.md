@@ -56,11 +56,17 @@
 ---
 
 ### MVP Milestones
-[The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
+[The MVP would be a very simple system in which you could open the app, select contacts, and then have the app check in on you, and if you don't respond to the check-ins, those contacts would be sent an alert.]
 
 #### Week 1
 _planning your app_
 * [goals for the week - creating the basic layout - all of the views and buttons]
+  * [day #1 - PersonalInfo and have the information save into the User class and create the Activation View and Settings View (a Tab Bar View) with segues
+  * [day #2 - Finish the Settings View (buttons to add/edit contacts, change time intervals, passcode vs. fingerprint, etc.), create Activation View & segues to the subsequent call and text views]
+  * [day #3 - Create table views on the call and text views & subsequent view for the text path (also with a table view)
+  * [day #4 - Finalize all views & possible segue paths between them.]
+  * [day #5 - Figure out how to have the app access contacts and implement these into the Person class and the table views for calling and texting.]
+
 
 #### Week 2
 _finishing a usable build_
