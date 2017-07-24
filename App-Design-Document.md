@@ -61,8 +61,8 @@
 #### Week 1
 _planning your app_
 * [goals for the week - creating the basic layout - all of the views and buttons]
-  * [day #1 - PersonalInfo and have the information save into the User class and create the Activation View and Settings View (a Tab Bar View) with segues
-  * [day #2 - Finish the Settings View (buttons to add/edit contacts, change time intervals, passcode vs. fingerprint, etc.), create Activation View & segues to the subsequent call and text views]
+  * [day #1 - plan out the project and then create PersonalInfo and figure out how to have the app access contacts and save into the Person class.]
+  * [day #2 - Create Home View and the Settings View (buttons to add/edit contacts, change time intervals, passcode vs. fingerprint, etc.), create Activation View & segues to the subsequent call and text views]
   * [day #3 - Create table views on the call and text views & subsequent view for the text path (also with a table view)
   * [day #4 - Finalize all views & possible segue paths between them.]
   * [day #5 - Figure out how to have the app access contacts and implement these into the Person class and the table views for calling and texting.]
