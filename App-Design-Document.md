@@ -61,33 +61,32 @@
 #### Week 1
 _planning your app_
 * [goals for the week - creating the basic layout - all of the views and buttons]
-  * [day #1 - plan out the project and then create PersonalInfo and figure out how to have the app access contacts and save into the Person class.]
-  * [day #2 - Import contacts into the Person class & Create Home View (activate button and settings button) and the Settings View (buttons to add/edit contacts, change time intervals, passcode)]
-  * [day #3 - Create Activation View & segues to the subsequent call and text views]
-  * [day #4 - Create table views on the call and text views & subsequent view for the text path (also with a table view)]
-  * [day #5 - Finalize all views & possible segue paths between them.]
+  * [day #1 - plan out the project, create PersonalInfo and figure out how to have the app access contacts and save into the Person class.]
+  * [day #2 - Import contacts into the Person class, Create Home View (activate button and settings button), Make Settings View (buttons to add/edit contacts, change time intervals, passcode)]
+  * [day #3 - segues to the subsequent call and text views - Create table views on the call and text views & subsequent view for the text path (also with a table view)]
+  * [day #4 - call and text from the app]
+  * [day #5 - show location & share location with the display share sheet]
 
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app - having app access contacts, text, call, and implementing contacts into the app so they can be chosen to alert/call/text]
-* [day #1 & day #2 Implement contacts into the table views for calling and texting.]
-* [day #3 - have the app be able to call]
-* [day #4 & day #5 - have the app send alerts and texts straight from the app]
+* [goals for the week: Core Data and have location been sent in a text & make UI easier to use]
+* [day #1 - have location be sent in a text. Option to share location with the person you just called/texted]
+* [day #2 - make UI more intuitive & add animations to the next buttons you need to press.]
+* [day #3 & day #4 - Core Data - login screen - start on home screen after logged in]
+* [day #5 - start Activation Mode, get developer license]
 
 #### Week 3
-* [goals for the week - Activation Mode]
-* [day #1 & day #2 - create activation mode & push notifications - have the app start on the Action View Controller when in Activated Mode]
-* [day #3 - ability to check in straight from the lock screen with passcode]
-* [day #4 - Finish Settings - actually be able to change phone numbers & interval of check-ins, etc.]
-* []
+* [goals for the week - Activation Mode, push notifications, Settings]
+* [day #1-3 - create activation mode & push notifications - have the app start on the Action View Controller when in Activated Mode]
+* [day #4 - ability to check in straight from the lock screen with passcode/fingerprint]
+* [day #5 - Settings - actually be able to change phone numbers & interval of check-ins, etc.]
 
 
 #### Week 4
-* [goals for the week, should be finishing all core features - finish activation Mode, deactivating process, Core Data - and have the User's Data/contacts be saved when they close the app]
-* [day #1 - Deactivation process - ask for passcode when deactivating]
-* [day #2 - easily deactivate/activate]
-* [day #3-5 - Core Data - have the User's data and contacts saved when they close the app]
+* [goals for the week, should be finishing all core features - finish settings, start making the User interface + user on-boarding more intuitive]
+* [day #1-2 - Continue Settings - actually be able to add new contacts, create groups of contacts to display in the text table view controller so you can send texts to group chats]
+* [day #3-5 - User interface and user on-boarding - add animations and make the UI prettier in general.]
 
 #### Week 5
 _starting the polish_
