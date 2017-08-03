@@ -73,7 +73,7 @@ _finishing a usable build_
 * [goals for the week: Core Data and have location been sent in a text & make UI easier to use]
 * [day #1 - have location be sent in a text. Option to share location with the person you just called/texted]
 * [day #2 - make UI more intuitive & add animations to the next buttons you need to press.]
-* [day #3 & day #4 - Core Data - login screen - start on home screen after logged in]
+* [day #3 & day #4 - Core Data - login screen - start on home screen after logged in - fingerprint]
 * [day #5 - start Activation Mode, get developer license]
 
 #### Week 3
