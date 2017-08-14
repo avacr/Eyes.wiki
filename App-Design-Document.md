@@ -85,16 +85,16 @@ _finishing a usable build_
 
 #### Week 4
 * [goals for the week, should be finishing all core features - finish settings, start making the User interface + user on-boarding more intuitive]
-* [day #1-2 - Continue Settings - actually be able to add new contacts, create groups of contacts to display in the text table view controller so you can send texts to group chats]
-* [day #3-5 - User interface and user on-boarding - add animations and make the UI prettier in general.]
+* [day #1 - add a "time last checked in" to the activated view controller - have the user check in with their fingerprint, fix deactivation view controller]
+* [day #2 - change share sheet for sharing location to a table view of contacts, create groups of contacts to display in the text table view controller so you can send texts to group chats]
+* [day #3-5 - User interface and user on-boarding - add animations and make the UI prettier in general, add scrolling to views with lots of information]
 
 #### Week 5
 _starting the polish_
 * [goals for the week - finalizing the UI]
-* [day #1 - color scheme]
-* [day #2 - work on the user on-boarding]
-* [day #3-4 - polish UI]
-* [day #5 - ship app] 
+* [day #1 - color scheme, polish UI, user on-boarding]
+* [day #2 - ship app!]
+* [day #3-5 - who knows]
 
 #### Week 6
 _submitting to the App Store_
